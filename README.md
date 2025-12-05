@@ -1,0 +1,2 @@
+# studygith.bym
+first repository
